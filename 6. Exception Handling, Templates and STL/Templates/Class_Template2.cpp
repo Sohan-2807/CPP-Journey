@@ -25,7 +25,7 @@ int main(){
     Array<int> ob;
     ob.getdata();
     ob.showdata();
-    Array<char> ob2;
+    Array<string> ob2;
     ob2.getdata();
     ob2.showdata();
     return 0;
