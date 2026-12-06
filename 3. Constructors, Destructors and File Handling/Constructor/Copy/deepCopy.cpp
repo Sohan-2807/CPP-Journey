@@ -1,17 +1,21 @@
 #include<iostream>
 using namespace std;
 
-class Reactangle{
+class Rectangle{
     int *l;
     int *b;
     public:
-    Reactangle(){
+    Rectangle(){
         l = new int(8);
         b = new int(4);
     }
-    Reactangle(Reactangle &ob){
+    Rectangle(Rectangle &ob){
         l = new int(*ob.l);
         b = new int(*ob.b);
+    }
+    ~Rectangle(){
+        delete l;
+        delete b;
     }
     void update(){
         *l = 23;
@@ -23,10 +27,10 @@ class Reactangle{
 };
 
 int main(){
-    Reactangle ob;
+    Rectangle ob;
     ob.showdata();
-    Reactangle r(ob);
+    Rectangle r(ob);
     r.showdata();
     ob.update();
-    r.showdata();   //r.showdata doesnot change as it is copying value rather than Address;
+    r.showdata();
 }
