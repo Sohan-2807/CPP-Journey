@@ -3,8 +3,18 @@
 using namespace std;
 
 int main(){
-    vector<int> p = {3,4,1,2,5};
-    cout<<"Rating is: \n";
+    int n;
+    cout<<"Enter number of elements: ";
+    cin>>n;
+    vector<int>p;
+    
+    int ele;
+    for(int i = 0;i<n;i++){
+        cout<<"Enter "<<i+1<<" element: ";
+        cin>>ele;
+        p.push_back(ele);
+    }
+    cout<<"Rating of "<<n<<" elements are: \n";
     for(int i=0;i<p.size();i++){
         cout<<"p"<<i+1<<":";
         for(int j=0;j<p[i];j++){
