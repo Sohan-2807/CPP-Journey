@@ -101,6 +101,9 @@ int main() {
     ops.sort(); // list has its own sort, std::sort doesn't work here
     cout << "sorted: "; display(ops);
 
+    ops.sort(greater<char>()); // list has its own sort, std::sort doesn't work here; it displays in decending order   
+    cout << "sorted in Descending order: "; display(ops);
+
     ops.unique(); // removes consecutive duplicates, so sort first
     cout << "unique: "; display(ops);
 
