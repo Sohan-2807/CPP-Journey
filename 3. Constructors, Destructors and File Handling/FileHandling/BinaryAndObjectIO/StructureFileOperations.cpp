@@ -8,14 +8,14 @@ struct Item {
 };
 
 int main() {
-    Item i1 = {1, 99.5}, i2;
+    Item i1 = {1, 99.5f}, i2;
 
     ofstream out("item.dat", ios::binary);
-    out.write((char*)&i1, sizeof(i1)); // write struct
+    out.write((char*)&i1, sizeof(i1));
     out.close();
 
     ifstream in("item.dat", ios::binary);
-    in.read((char*)&i2, sizeof(i2));   // read struct
+    in.read((char*)&i2, sizeof(i2));
     in.close();
 
     cout << "ID: " << i2.id << ", Price: " << i2.price << endl;
