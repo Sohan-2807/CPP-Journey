@@ -7,6 +7,7 @@ class NegativeValueException : public exception {
     string message;
 public:
     NegativeValueException(const string& msg) : message(msg) {}
+    // Overriding what() to return our custom error message
     const char* what() const noexcept override {
         return message.c_str();
     }
